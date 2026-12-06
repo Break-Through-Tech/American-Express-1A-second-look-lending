@@ -12,7 +12,7 @@ We developed a credit-risk prediction and lending decision framework to expand a
 
 | Name | GitHub Handle | Contribution |
 | --- | --- | --- |
-| Faith Akanbi | | |
+| Faith Akanbi | [@fakanbi](https://github.com/fakanbi) | Handled outlier analysis ([#14](../../pull/14)), logistic regression model ([#28](../../pull/28)), and final presentation preparation. |
 | Justin Chan | | |
 | Sam He | [@jiakuanghe](https://github.com/jiakuanghe) | Masked categorical value processing ([#13](../../pull/13)), feature engineering ([#16](../../pull/16)), Streamlit application development, model deployment and prediction validation ([#26](../../pull/26)), and final presentation preparation. |
 | Sharon Benard | | |
