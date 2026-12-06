@@ -16,7 +16,7 @@ We developed a credit-risk prediction and lending decision framework to expand a
 | Justin Chan | | |
 | Sam He | [@jiakuanghe](https://github.com/jiakuanghe) | Masked categorical value processing ([#13](../../pull/13)), feature engineering ([#16](../../pull/16)), Streamlit application development, model deployment and prediction validation ([#26](../../pull/26)), and final presentation preparation. |
 | Sharon Benard | | |
-| Eric Le | [@eric134](https://github.com/eric134) | Visualized correlations with heatmap ([#15](../../pull/15)) |
+| Eric Le | [@eric134](https://github.com/eric134) | Visualized correlations with heatmap ([#15](../../pull/15)), and final presentation preparation. |
 | Aryan Patel | | |
 | Dana Hammouri | | |
 | Arshiya Sharma | | |
