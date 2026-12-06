@@ -13,7 +13,7 @@ We developed a credit-risk prediction and lending decision framework to expand a
 | Name | GitHub Handle | Contribution |
 | --- | --- | --- |
 | Faith Akanbi | [@fakanbi](https://github.com/fakanbi) | Handled outlier analysis ([#14](../../pull/14)), logistic regression model ([#28](../../pull/28)), and final presentation preparation. |
-| Justin Chan | [[@JChan135]](https://github.com/JChan135) | Aggregated and joined tables ([#10](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/10)), started feature engineering ([#16](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/16)), XGBoost Model ([#25](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/25)), and final presentation preparation. |
+| Justin Chan | [@JChan135](https://github.com/JChan135) | Aggregated and joined tables ([#10](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/10)), started feature engineering ([#16](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/16)), XGBoost Model ([#25](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/25)), and final presentation preparation. |
 | Sam He | [@jiakuanghe](https://github.com/jiakuanghe) | Masked categorical value processing ([#13](../../pull/13)), feature engineering ([#16](../../pull/16)), Streamlit application development, model deployment and prediction validation ([#26](../../pull/26)), and final presentation preparation. |
 | Sharon Benard | | |
 | Eric Le | [@eric134](https://github.com/eric134) | Visualized correlations with heatmap ([#15](../../pull/15)), and final presentation preparation. |
