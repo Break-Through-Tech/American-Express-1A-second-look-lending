@@ -1,0 +1,7 @@
+RANDOM split | train 800000  val 200000  thin-share(val) 0.301
+val weeks span: 0-91 (same weeks as train)
+
+=== RANDOM split results ===
+R0 XGB team params / base (92)       overall=0.7779  established=0.7954  thin=0.7154  (171 trees, 12s)
+R2 XGB tuned / all features          overall=0.7783  established=0.7954  thin=0.7170  (443 trees, 63s)
+R3 LightGBM tuned / all features     overall=0.7784  established=0.7957  thin=0.7167  (270 trees, 21s)

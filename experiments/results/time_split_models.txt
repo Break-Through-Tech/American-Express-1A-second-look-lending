@@ -1,0 +1,25 @@
+merged: (1000000, 191) | base features 92 | all features 188
+train weeks 0-73 (804297 rows) | val weeks 74-91 (195703 rows)
+
+=== single models (time split) ===
+M0 XGB team params / base (92)       overall=0.7690  established=0.7954  thin=0.7111  (88 trees, 8s)
+M1 XGB team params / all features    overall=0.7694  established=0.7955  thin=0.7114  (150 trees, 24s)
+M2 XGB tuned / all features          overall=0.7694  established=0.7955  thin=0.7113  (409 trees, 59s)
+M3 LightGBM tuned / all features     overall=0.7694  established=0.7957  thin=0.7110  (217 trees, 19s)
+M4 Ensemble M2 + M3 (rank average)   overall=0.7695  established=0.7957  thin=0.7113  
+
+=== segment models (one model per applicant group) ===
+   established  AUC=0.7957 (n_train=563080, trees=275)
+   thin         AUC=0.7103 (n_train=241217, trees=404)
+M5 Segment models (thin + established) overall=0.7696  established=0.7957  thin=0.7103  
+
+==================== SUMMARY (time split) ====================
+model                                 overall  establ.    thin
+M0 XGB team params / base (92)         0.7690   0.7954  0.7111
+M1 XGB team params / all features      0.7694   0.7955  0.7114
+M2 XGB tuned / all features            0.7694   0.7955  0.7113
+M3 LightGBM tuned / all features       0.7694   0.7957  0.7110
+M4 Ensemble M2 + M3 (rank average)     0.7695   0.7957  0.7113
+M5 Segment models (thin + established)   0.7696   0.7957  0.7103
+
+Best overall AUC: M5 Segment models (thin + established) = 0.7696 (deployed setup M0 = 0.7690, gain +0.0006)

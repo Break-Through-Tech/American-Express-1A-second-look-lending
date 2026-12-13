@@ -1,0 +1,5 @@
+time columns added as predictors: ['WEEK_NUM', 'MONTH', 'decision_ord']
+
+=== RANDOM split, all features ===
+WITH WEEK_NUM + MONTH + decision date (leaky) overall=0.7800  established=0.7954  thin=0.7236
+WITHOUT time columns (clean)                 overall=0.7784  established=0.7955  thin=0.7171
