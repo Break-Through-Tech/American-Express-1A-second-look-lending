@@ -17,7 +17,7 @@ We developed a credit-risk prediction and lending decision framework to expand a
 | Sam He | [@jiakuanghe](https://github.com/jiakuanghe) | Masked categorical value processing ([#13](../../pull/13)), feature engineering ([#16](../../pull/16)), Streamlit application development, model deployment and prediction validation ([#26](../../pull/26)), and final presentation preparation. |
 | Sharon Benard |[@SharonBenard](https://github.com/SharonBenard)|Handled random forest model ([#27](../../pull/27)) and final presentation preparation.  |
 | Eric Le | [@eric134](https://github.com/eric134) | Visualized correlations with heatmap ([#15](../../pull/15)), and final presentation preparation. |
-| Aryan Patel | | |
+| Aryan Patel | [@aryanpatel142006](https://github.com/aryanpatel142006) | Built the final presentation deck. Ran model-ceiling experiments (extended and categorical feature sets, tuned XGBoost and LightGBM, segment models, random-split and leakage checks) and added SHAP explainability for the deployed model ([#PRNUM](../../pull/PRNUM)). |
 | Dana Hammouri | | |
 | Arshiya Sharma | | |
 | Clare Luo | | |
@@ -78,6 +78,7 @@ Our team developed preprocessing, modeling, and deployment components in paralle
 | [`feature/random-forest`](../../tree/feature/random-forest) | Random forest modeling | [#27](../../pull/27) |
 | [`Linear-Regression-Model`](../../tree/Linear-Regression-Model) | Regression modeling branch (repository branch name) | [#28](../../pull/28) |
 | [`LightGBM`](../../tree/LightGBM) | LightGBM development branch | — |
+| [`feature/model-experiments`](../../tree/feature/model-experiments) | Model-ceiling experiments and SHAP explainability | [#PRNUM](../../pull/PRNUM) |
 
 The deployment branch includes the following files:
 
@@ -216,6 +217,16 @@ The proposed policy improved simulated expected profit by $1.5M and the Inclusiv
 On the approximately 200,000 held-out applications, the final policy increased thin-file approvals from 35.8% to 72.7%, compared with a 71.0% approval rate for established applicants. The final presentation also reports an increase in the default-rate measure among approved loans from 8.0% to 9.6%; because held-out labels were hidden, this should not be interpreted as an independently verified realized default rate.
 
 These results illustrate the trade-off between inclusion, risk, and profitability. The reported financial results are simulations on challenge data, not realized American Express business outcomes. Near-parity on the selected inclusion metric does not establish fairness across all populations or compliance with lending regulations.
+
+### Model Ceiling Experiments
+
+To test whether a higher AUC was reachable, we compared the deployed setup with extended and categorical feature sets (188 features in total), tuned XGBoost, tuned LightGBM, an ensemble, and separate models for thin-file and established applicants. On the chronological split, the best result (0.7696) was only 0.0006 above the deployed model (0.7690). A random split scored about 0.778, and adding time columns as features raised it to 0.780. In both cases the gain came entirely from thin-file applicants, whose risk drifts over time, so neither would hold for future applicants. Details and code: [`experiments/`](experiments/).
+
+### Explainability (SHAP)
+
+[`notebooks/shap_explainability.ipynb`](notebooks/shap_explainability.ipynb) explains the deployed model with SHAP. The bureau risk-assessment score and the masked education category account for about 82% of total feature influence. Thin-file applicants have no bureau score, so for them education carries 54% of the explanation, compared with 31% for established applicants. Missing bureau history adds risk on its own: it accounts for about half of the thin-file overestimate that our × 0.73 calibration corrects.
+
+![Top features by applicant group](notebooks/figures/shap_by_group.png)
 
 ## 🖥️ Model Deployment & Live Demo
 
