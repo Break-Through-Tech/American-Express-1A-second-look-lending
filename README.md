@@ -208,12 +208,13 @@ Results from the latest eight labeled weeks (84–91), covering approximately 87
 | Inclusive Profit Score | $59.4M | $64.6M |
 | Thin-file repayers approved | 41.0% | 78.1% |
 | Established repayers approved | 78.1% | 78.1% |
+| Default rate among approved loans | 8.0% | 9.6% |
 
-The proposed policy improved simulated expected profit by $1.5M and the Inclusive Profit Score by approximately 8.7%, while substantially reducing the inclusion gap on this validation window.
+The proposed policy improved simulated expected profit by $1.5M and the Inclusive Profit Score by approximately 8.7%, while substantially reducing the inclusion gap on this validation window. The trade-off is a higher default rate among approved loans, which rose from 8.0% to 9.6%.
 
 ### Held-out Test File
 
-On the approximately 200,000 held-out applications, the final policy increased thin-file approvals from 35.8% to 72.7%, compared with a 71.0% approval rate for established applicants. The final presentation also reports an increase in the default-rate measure among approved loans from 8.0% to 9.6%; because held-out labels were hidden, this should not be interpreted as an independently verified realized default rate.
+On the approximately 200,000 held-out applications, the final policy increased thin-file approvals from 35.8% to 72.7%, compared with a 71.0% approval rate for established applicants. Held-out labels are hidden, so only approval rates can be reported for this file.
 
 These results illustrate the trade-off between inclusion, risk, and profitability. The reported financial results are simulations on challenge data, not realized American Express business outcomes. Near-parity on the selected inclusion metric does not establish fairness across all populations or compliance with lending regulations.
 
@@ -245,7 +246,7 @@ All six sample predictions matched the corresponding notebook outputs during pro
 
 ## 🚀 Next Steps
 
-- Explore LightGBM and self-attention models to capture additional feature interactions.
+- Train and evaluate on real or richer data: XGBoost, LightGBM, an ensemble and segment models all plateaued at about 0.77 AUC on the chronological split, which suggests the limit is the synthetic data rather than the model.
 - Introduce an explicit maximum default-rate constraint when optimizing the approval policy.
 - Monitor temporal risk drift and recalibrate thin-file scores as new labeled data becomes available.
 - Evaluate policy robustness on additional time periods and broader fairness measures before considering real-world use.
