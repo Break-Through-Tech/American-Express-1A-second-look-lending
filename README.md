@@ -17,7 +17,7 @@ We developed a credit-risk prediction and lending decision framework to expand a
 | Sam He | [@jiakuanghe](https://github.com/jiakuanghe) | Masked categorical value processing ([#13](../../pull/13)), feature engineering ([#16](../../pull/16)), Streamlit application development, model deployment and prediction validation ([#26](../../pull/26)), and final presentation preparation. |
 | Sharon Benard |[@SharonBenard](https://github.com/SharonBenard)|Handled random forest model ([#27](../../pull/27)) and final presentation preparation.  |
 | Eric Le | [@eric134](https://github.com/eric134) | Visualized correlations with heatmap ([#15](../../pull/15)), and final presentation preparation. |
-| Aryan Patel | [@aryanpatel142006](https://github.com/aryanpatel142006) | Built the final presentation deck. Ran model-ceiling experiments (extended and categorical feature sets, tuned XGBoost and LightGBM, segment models, random-split and leakage checks) and added SHAP explainability for the deployed model ([#29](../../pull/29)). |
+| Aryan Patel | [@aryanpatel142006](https://github.com/aryanpatel142006) | Created the final presentation deck. Ran model-ceiling experiments comparing tuned XGBoost, LightGBM, an ensemble and segment models on extended feature sets, with random-split and leakage checks, and added SHAP explainability for the deployed model ([#29](../../pull/29)). |
 | Dana Hammouri | | |
 | Arshiya Sharma | | |
 | Clare Luo | | |
