@@ -78,6 +78,7 @@ Our team developed preprocessing, modeling, and deployment components in paralle
 | [`feature/random-forest`](../../tree/feature/random-forest) | Random forest modeling | [#27](../../pull/27) |
 | [`Linear-Regression-Model`](../../tree/Linear-Regression-Model) | Regression modeling branch (repository branch name) | [#28](../../pull/28) |
 | [`LightGBM`](../../tree/LightGBM) | LightGBM development branch | — |
+| [`feature/model-experiments`](../../tree/feature/model-experiments) | Model-ceiling experiments and SHAP explainability | [#29](../../pull/29) |
 
 The deployment branch includes the following files:
 
