@@ -241,9 +241,7 @@ All six sample predictions matched the corresponding notebook outputs during pro
 
 > This application is an educational prototype using synthetic examples. It is not intended for real-world credit decisions. Do not upload personal or confidential financial information.
 
-<!-- Optional: upload an application screenshot to assets/streamlit-demo.png and uncomment the following line.
-![Streamlit application preview](assets/streamlit-demo.png)
--->
+![Streamlit application preview: the sample thin-file applicant is declined](assets/streamlit-demo.png)
 
 ## 🚀 Next Steps
 
