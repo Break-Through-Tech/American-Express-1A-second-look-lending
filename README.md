@@ -18,7 +18,7 @@ We developed a credit-risk prediction and lending decision framework to expand a
 | Sharon Benard |[@SharonBenard](https://github.com/SharonBenard)|Handled random forest model ([#27](../../pull/27)) and final presentation preparation.  |
 | Eric Le | [@eric134](https://github.com/eric134) | Visualized correlations with heatmap ([#15](../../pull/15)), and final presentation preparation. |
 | Aryan Patel | [@aryanpatel142006](https://github.com/aryanpatel142006) | Created the final presentation deck. Ran model-ceiling experiments comparing tuned XGBoost, LightGBM, an ensemble and segment models on extended feature sets, with random-split and leakage checks, and added SHAP explainability for the deployed model ([#29](../../pull/29)). |
-| Dana Hammouri |[@dh105](https://github.com/dh105) | Handled missing values, LightGBM model, and final presentation preparation|
+| Dana Hammouri |[@dh105](https://github.com/dh105) | Handled missing values([#11](../../pull/11), LightGBM model([#30](../../pull/30), and final presentation preparation|
 
 
 ## 🎯 Project Highlights
